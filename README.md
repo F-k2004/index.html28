@@ -10,7 +10,7 @@
     overflow: hidden;
     background: #000013;
   }
-  canvas {
+  anvas {
     display: block;
     filter: brightness(1.5) blur(1.5px);
   }
